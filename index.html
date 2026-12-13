@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>进化收割机 · 战术地图</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#121418;color:#f8f6f1;font:14px "Segoe UI","Microsoft YaHei",sans-serif;display:grid;grid-template-columns:56fr 44fr;min-height:100svh}
+.poster{position:relative;isolation:isolate;overflow:hidden;background:#e64d3c;min-height:580px}
+.art{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.stamp{position:absolute;top:6%;left:8%;display:flex;align-items:center;gap:12px;font:900 13px Arial;letter-spacing:2px}
+.stamp svg{width:36px}
+.caption{position:absolute;bottom:8%;left:8%}
+.caption strong{font:italic 1000 clamp(54px,7vw,132px)/.89 "Arial Black",Arial,sans-serif;letter-spacing:-.055em;display:block;transform:scaleX(.83);transform-origin:left}
+.caption span{display:flex;align-items:center;gap:12px;font-weight:bold;letter-spacing:6px;margin-top:23px}
+.caption span:before{content:"";background:#ff5149;width:42px;height:3px}
+main{display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at left top,#242529 0,transparent 65%)}
+.login-card{width:min(68%,380px);padding:40px 0}
+.kicker{display:flex;align-items:center;gap:11px;font:bold 11px Arial;letter-spacing:2px;color:#ff7065}
+.kicker:before{content:"";height:12px;width:26px;transform:skew(-26deg);background:repeating-linear-gradient(90deg,#ff5149 0 5px,transparent 5px 9px)}
+h1{font-size:clamp(28px,2.7vw,48px);font-weight:900;letter-spacing:1px;margin:14px 0 6px}
+p{color:#aeb4bd;line-height:1.7;margin:0}
+form{margin-top:36px}
+.field{margin-bottom:23px}
+label{display:block;margin-bottom:9px;font-weight:600}
+input,button{width:100%;font:inherit;color:inherit}
+.field input{border:1px solid #41454d;background:#1e2127;padding:0 15px;height:50px;outline:none;border-radius:2px}
+.field input:focus{border-color:#ff655a;box-shadow:inset 3px 0 #ff5149}
+button{display:flex;justify-content:space-between;align-items:center;cursor:pointer;height:52px;background:#df392f;border:0;font-weight:bold;font-size:16px;margin-top:32px;padding:0 22px;clip-path:polygon(0 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%)}
+button:hover{background:#f14639}
+button:after{content:"⟶";font-size:23px}
+button:disabled{opacity:.6}
+#errMsg{color:#ff8f82;margin-top:10px;min-height:24px}
+@media(max-width:760px){
+ body{display:block}
+ .poster{height:32svh;min-height:190px}
+ .caption{bottom:11%;left:7%}
+ .caption strong{font-size:clamp(38px,10vw,58px)}
+ .caption span,.stamp{display:none}
+ .login-card{width:min(86%,420px);padding:32px 0 12px}
+ form{margin-top:24px}
+ .field input{font-size:16px}
+ .art{height:160%;top:-30%}
+}
+</style>
+</head>
+<body>
+<section class="poster" aria-hidden="true">
+<div class="stamp"><svg aria-hidden="true" viewBox="0 0 50 46" width="43" height="41" fill="currentColor"><path d="M0 19 25 1l25 18-10 1L25 10 10 20zM6 28l19-13 19 13-9 2-10-7-10 7zM14 37l11-9 11 9-11 8z"/></svg> TACTICAL MAP</div>
+<svg class="art" viewBox="0 0 760 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#bc2828"/><stop offset=".62" stop-color="#ff8158"/><stop offset="1" stop-color="#f7cc91"/></linearGradient>
+<linearGradient id="rock" x2=".15" y2="1"><stop stop-color="#4e2c32"/><stop offset="1" stop-color="#12141a"/></linearGradient>
+<filter id="noise"><feTurbulence type="fractalNoise" baseFrequency=".49" numOctaves="3" stitchTiles="stitch"/></filter>
+<pattern id="grid" width="82" height="82" patternUnits="userSpaceOnUse"><path d="M82 0H0V82" stroke="#ffebc9" opacity=".22" fill="none"/><path d="M0 5V0H5" stroke="#ffe5cd" fill="none"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0H760V900H0Z"/>
+<path fill="#8f151e" opacity=".32" d="M90 0H255L0 520V180ZM275 0H310L0 624V550ZM654 0H760V360L380 560Z"/>
+<circle cx="446" cy="358" r="202" fill="#ffe3b5"/>
+<path fill="url(#grid)" d="M0 0H760V900H0Z"/>
+<g stroke="#ffe4b6" fill="none"><circle cx="446" cy="358" r="232" opacity=".55"/><circle cx="446" cy="358" r="245" stroke-dasharray="1 10" stroke-width="6"/><path d="M446 71v85M150 358h85m420 0h85" /></g>
+<path fill="#f59969" d="M0 301 78 342 172 290 288 410 366 369 409 400 520 324 558 355 707 255 760 210V720H0Z"/>
+<path fill="#bb5041" d="M0 276 148 415 234 365 308 472 409 442 465 490 628 328 676 329 760 250V794H0Z"/>
+<path fill="#963633" d="M0 128 84 259 93 338 183 398 218 469 268 467 308 502 487 575 615 435 661 403 760 366V824H0Z"/>
+<path fill="#e96247" d="m84 259 9 79 90 60 35 71-66-56-44-13 31-3-76-74zM659 329l-96 106 48-87 17-20z"/>
+<g fill="#482832"><path d="M410 552V379l12-18v-53l10-35 6 91 9 23 8-4 6-98 9-22 2-50h4l5 68 10 28 2 55 18 22v141l-34 52z"/><path d="m392 420 50-30 76-3 17 14-34 4-33 21zM474 336l58-15-42 28zM430 356l-56-28 48 9z"/></g>
+<path fill="#ffb26c" d="m431 318 5 54 10 20-7 57-9-22zM474 292l6 34-3 54-8-21zM479 430l14-15-13 68z"/>
+<path fill="url(#rock)" d="M0 425 74 472 119 465 246 549 315 529 345 549 401 499 454 508 537 467 636 483 690 404 760 391V900H0Z"/>
+<path fill="#1c1b22" d="M0 312 48 417 99 435 123 510 263 568 314 664 461 611 607 617 760 455V900H0Z"/>
+<path fill="#11141a" d="M0 524 107 593 162 587 244 639 341 630 519 693 664 556 711 544 760 471V900H0Z"/>
+<path d="m266 276 20 4 13-8-12 14zm44-34 13 4 8-5-9 10zm-61 3 10 3 5-3-5 7z" fill="#532930"/>
+<path filter="url(#noise)" opacity=".18" style="mix-blend-mode:overlay" d="M0 0H760V900H0Z"/>
+</svg>
+<div class="caption"><strong>EVO<br>HARVESTER</strong><span>进化收割机战术地图</span></div>
+</section>
+<main><div class="login-card">
+  <div class="kicker">TEAM ACCESS</div>
+  <h1>战队授权</h1>
+  <p>战队教练组授权访问</p>
+  <form id="loginForm" autocomplete="on">
+
+    <div class="field"><label for="code">战队授权码</label>
+    <input id="code" type="password" autocomplete="off" placeholder="粘贴专属授权码" required></div>
+    <label style="display:flex;align-items:center;gap:6px;font-size:13px;color:#bac1cb">
+      <input type="checkbox" style="width:auto;accent-color:#ed443b" id="remember">在这台设备上记住授权
+    </label>
+    <button id="submitBtn" type="submit">进入战术地图</button>
+    <p id="errMsg" role="alert"></p>
+    </form></div></main>
+    <template id="dashboard">
+  <header class="topbar">
+    <div class="brand"><svg aria-hidden="true" viewBox="0 0 50 46" width="43" height="41" fill="currentColor"><path d="M0 19 25 1l25 18-10 1L25 10 10 20zM6 28l19-13 19 13-9 2-10-7-10 7zM14 37l11-9 11 9-11 8z"/></svg><div>进化收割机<small>EVO HARVESTER</small></div></div>
+    <nav id="mapTabs" class="map-tabs" aria-label="地图切换"></nav>
+    <div class="user-bar">
+      <span id="userName" class="user-name"></span>
+      <button id="logoutBtn" title="退出登录">退出</button>
+    </div>
+  </header>
+  <main class="workspace">
+    <div class="map-column">
+      <div class="map-toolbar" aria-label="地图图层">
+        <button id="toggleAlgs" class="tool-btn" hidden>实测点位</button>
+        <button id="toggleHeat" class="tool-btn" hidden>热力图</button>
+        <button id="togglePois" class="tool-btn">地名边界</button>
+        <button id="toggleCluster" class="tool-btn" hidden>合并 50m</button>
+        <button id="filterMinSeen" hidden>频次：全部</button>
+      </div>
+      <section class="map-stage" aria-label="战术地图视图">
+        <canvas id="mapCanvas" aria-label="拖动平移，滚轮缩放"></canvas>
+        <div class="zoom">
+          <button id="zoomInBtn" aria-label="放大" title="放大">+</button>
+          <button id="zoomOutBtn" aria-label="缩小" title="缩小">−</button>
+          <button id="resetViewBtn" aria-label="重置视图" title="重置视图"><svg width="19" height="19" viewBox="0 0 20 20" stroke="currentColor" fill="none" stroke-width="1.7"><path d="M2 7V2H7M13 2H18V7M18 13V18H13M7 18H2V13"/><circle cx="10" cy="10" r="2"/></svg></button>
+        </div>
+        <div id="emptyNotice" class="empty-notice" hidden></div>
+      </section>
+      <footer class="map-legend">
+        <span id="legendAlgs" hidden><i></i>观测 1–2 场</span>
+        <span id="legendHot" hidden><i></i>观测 ≥3 场</span>
+        <span id="buildBadge"></span>
+      </footer>
+    </div>
+    <aside class="sidebar">
+      <section class="map-info">
+        <div class="kicker" id="mapEnglish"></div>
+        <h1 id="statMapName">加载地图</h1>
+        <div class="summary"><span id="algsBadge"></span><span><b id="statTotalCount">0</b> <span id="statCountLabel">候选点</span></span></div>
+      </section>
+      <div class="block-head">
+        <h2>落点周边出现率</h2>
+        <label><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="8" r="6"/><path d="m12 12 6 6"/></svg>
+        <input id="poiSearch" type="search" aria-label="搜索落点" placeholder="搜索落点"></label>
+      </div>
+      <div class="freq-key"><span>落点 / 全部样本</span><button data-sort="250">250 米 ↓</button><button data-sort="350">350 米</button></div>
+      <div id="poiList" class="poi-list"></div>
+      <p id="coverageNote" hidden></p>
+    </aside>
+  </main>
+  </template>
+    <script src="./access.js"></script></body></html>
